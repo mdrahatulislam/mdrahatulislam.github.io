@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T11:45:52Z",
-  "total": 68,
+  "updated": "2026-12-08T14:11:26Z",
+  "total": 73,
   "hindex": 5,
   "i10index": 1,
   "papers": [
@@ -36,6 +36,11 @@
     },
     {
       "title": "Jumping behavior analysis after identification of daycare children's activities utilizing yolov8 algorithm",
+      "year": "2024",
+      "cites": 5
+    },
+    {
+      "title": "Brain tumor detection and classification in MRI using hybrid ViT and GRU model with explainable AI in southern Bangladesh. Sci Rep 14 (1): 22797",
       "year": "2024",
       "cites": 5
     },
