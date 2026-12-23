@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T09:13:15Z",
-  "total": 68,
+  "updated": "2026-12-23T09:46:44Z",
+  "total": 70,
   "hindex": 5,
   "i10index": 1,
   "papers": [
@@ -17,7 +17,7 @@
     {
       "title": "Autism Spectrum disorder identification from facial images using Fine tuned Pre-trained deep learning models and Explainable AI techniques",
       "year": "2025",
-      "cites": 7
+      "cites": 8
     },
     {
       "title": "Real time-based face recognition, tracking, counting, and calculation of spent time of person using OpenCV and centroid tracker algorithms",
@@ -42,7 +42,7 @@
     {
       "title": "Kid activity recognition: A comprehensive study of kid activity recognition with monitoring activity level using YOLOv8s algorithms",
       "year": "2024",
-      "cites": 4
+      "cites": 5
     },
     {
       "title": "Identification of Human Activity by Utilizing YOLOv5s Approaches",
